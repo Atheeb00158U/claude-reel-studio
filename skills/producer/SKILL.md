@@ -19,6 +19,7 @@ The entry point of the Reel Studio team. Every video starts here, and every othe
 | `captions` | spoken-word captions: chunking, words per line, jigsaw stacks, timing, placement, measured contrast |
 | `typography-titles` | titles, hook headlines, CTA text, lower thirds, kinetic type |
 | `ui-motion-graphics` | UI screens and elements: panels, ledgers, cards, comment/CTA UIs, mock apps, easing |
+| `animator` | animated shots with depth, texture and realism; six modes: breakdown (3D), graph, minimal-graphics, map-route, stick-figure, zachdfilms |
 | `video-effects` | compositing effects: mattes, cut-outs, text behind subject, cards, orbit, frame break |
 | `vfx-glitch` | engagement punches: glitches, inverts, flashes, RGB split, strobes |
 | `color-grading` | looks, LUTs, shot matching (never fake relighting) |
@@ -34,7 +35,7 @@ The entry point of the Reel Studio team. Every video starts here, and every othe
 3. **Lock it.** `style-library` → `lock <id> <video folder>/03_project/` writes `style.lock.json`. Every department reads its own section from the lock file, not from memory. Record `Style: <id> v<version>` in the video's README and DELIVERY_NOTES. A style change in the middle of a video happens only when Atheeb asks; re-lock and note it.
 4. **Brief and plan.** Write a one-screen plan: goal, audience, length, structure from the style's `format.structure`, beats (hook, turns, payoff, CTA), which department does what, and what the style says each department must do. Show it before building when Atheeb is present.
 5. **Hand off in this order** (each department loads its skill and its style section):
-   script-and-voice → footage-research → editor → captions → typography-titles → ui-motion-graphics → video-effects → vfx-glitch → color-grading → music-director → sound-design → qa-delivery.
+   script-and-voice → footage-research → editor → captions → typography-titles → ui-motion-graphics → animator → video-effects → vfx-glitch → color-grading → music-director → sound-design → qa-delivery.
    (music-director can draft the arc right after script-and-voice, since the beats are known; it renders once the cut is locked.)
    Departments can overlap (sourcing while the VO renders), but the edit is cut to the final VO timings.
 6. **Drafts.** A short test first (first 20–30 s), then the full render. Before showing any draft, `qa-delivery` runs the checklist.

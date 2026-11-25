@@ -61,6 +61,15 @@ Read the style first: `style.lock.json` → `ui_motion` (easing, durations in fr
 - Fonts and logos: Inter (iOS-like), Roboto (Google), Liberation Sans (Arial, Google Search), Noto Color Emoji rendered to PNG (raea can't draw colour-emoji fonts). Get official logos from the brand CDN through the browser, then file them in `_Global library/brand/`.
 - Older starter code: `assets/showcase-lab.tsx` (ledgers, held cards, comment pills, glass panels). MMH components (LinkedIn composer, TestCard, WindowStack, Carousel) are in `_Global library/remotion_kit`, to port on first use.
 
+## Depth, texture and the animator modes (Nov 2026)
+"The animations are looking cheap and basic. We need more depth and more texture and bit more realism" (Atheeb). Every graphic gets the depth pass in `animator/references/depth-texture-realism.md`:
+- **Phones are objects.** Use a glass body with a specular edge and a screen that catches the key light, sitting on a surface with a soft contact shadow. Grain goes over the whole frame. A flat black rounded rectangle on a flat colour field reads as a template.
+- **Documents are paper.** Give them fibre texture, a slight curl or lift, ink and highlighter that sit *in* the paper, and a desk under them.
+- **Charts and counters inside their app** come from the `animator` `graph` engine when the app has no chart of its own. Restyle it to the app, then give it the same surface and grain.
+- **Money flows, splits and comparisons** are `minimal-graphics` patterns (`converge`, `spread`, `flow`, `compare`). Use 3D coins or notes rendered with the `breakdown` engine in place of dots.
+- **Exploded and turning objects** (a portfolio splitting into assets, a phone, a safe) come from `breakdown`.
+- **2.5D camera:** layers at different depths move at different speeds; objects turn as they arrive and settle with a small overshoot.
+
 ## Steps
 1. For every line, write: *what real app or artefact would show this?* → the screen, the action on it, the word each element lands on, and what the camera follows. Write it down before building.
 2. Build from `real-app-kit.tsx`, restyled with the style's tokens. Render a sheet of stills (`--at`) at each landing word and check:

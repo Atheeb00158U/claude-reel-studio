@@ -1,6 +1,6 @@
 # claude-reel-studio
 
-Reel Studio, a Claude Cowork / Claude Code plugin (v0.6.2). Install by zipping this folder as `reel-studio.plugin`, or add the repo as a plugin source.
+Reel Studio, a Claude Cowork / Claude Code plugin (v0.7.0). Install by zipping this folder as `reel-studio.plugin`, or add the repo as a plugin source.
 
 # Reel Studio — a video production team
 
@@ -19,6 +19,7 @@ Start every video with the **producer**. It asks which saved style to use, plans
 | captions | Spoken-word captions: words per chunk and line, line breaks, jigsaw stacks with optical spacing, timing, safe zones, measured contrast (tools: stack_layout.py, caption_check.py) |
 | typography-titles | Titles, hook headlines, CTA text, lower thirds, kinetic type |
 | ui-motion-graphics | UI screens and elements: ledgers, cards, comment/CTA UIs, mock apps, end cards; easing and tokens |
+| animator | Animated shots with depth, texture and realism. Six modes from Maverick Maltin's MIT skills: breakdown (3D exploded objects), graph, minimal-graphics, map-route, stick-figure, zachdfilms (Higgsfield what-if CGI) |
 | video-effects | Matte-based compositing: cut-outs, text behind subject, paper cut, orbit, frame break, green screen… |
 | vfx-glitch | Engagement punches: invert/shape glitches, RGB split, flashes, strobes |
 | color-grading | Reference-matched looks baked to LUTs; never fake relighting |
@@ -30,6 +31,11 @@ Start every video with the **producer**. It asks which saved style to use, plans
 `Claude video work/_Global library/styles/` on the Mac: one folder per style (`style.json`, `STYLE.md`, `CHANGELOG.md`), plus `INDEX.md`, the learning log `LOG.md` and the `styles.py` tool. Each video gets a `style.lock.json`, so it stays consistent even as the style keeps learning. Mirror for other Claude surfaces: the project doc `claude/style-library.md`.
 
 Seeded styles: `gridd-mmh-ad-story`, `berribot-mmh-explainer`, `claude-showcase-listicle` (draft). Default glitch everywhere: ShapeGlitch (from the cold brew v2 reel).
+
+## v0.7.0
+- New `animator` department with six modes adapted from [claude-animate-skills](https://github.com/maverickmaltin/claude-animate-skills) (MIT, Maverick Maltin): breakdown, graph, minimal-graphics, map-route, stick-figure, zachdfilms. Each mode keeps its MODE.md, template, examples and `render.py`; output MP4s go into the raea composition.
+- `render.py` patched to serve three.js and MapLibre locally (`ANIMATE_VENDOR`, set by `animator/scripts/vendor.sh`) because the cloud blocks the CDNs. Archivo Black for zachdfilms lives in `_Global library/fonts`.
+- `animator/references/depth-texture-realism.md`: the bar after Atheeb's note on the Wealthometry Script 1 v2 test ("the animations are looking cheap and basic. We need more depth and more texture and bit more realism"). `ui-motion-graphics` gets the same depth pass and uses the animator engines for charts, money flows and 3D objects.
 
 ## v0.3
 - `captions` split out as its own deep skill (research-backed rules for words per chunk/line, line breaks, reading speed, stacking with optical spacing, safe zones, measured contrast; tools `stack_layout.py` and `caption_check.py`); `typography-titles` holds titles, headlines and kinetic type.

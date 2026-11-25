@@ -1,7 +1,7 @@
 {
   "name": "reel-studio",
-  "version": "0.6.2",
-  "description": "A video production team for Berribot and Gridd AI: a producer that plans each video and asks which saved style and rights mode to use; departments for script and voice, footage sourcing, editing, captions, UI motion, effects, glitch VFX, colour, music arc, sound and QA; and a style library that learns from every approval and rejection.",
+  "version": "0.7.0",
+  "description": "A video production team for Berribot and Gridd AI: a producer that plans each video and asks which saved style and rights mode to use; departments for script and voice, footage sourcing, editing, captions, UI motion, animation (six modes: 3D breakdown, graph, minimal graphics, map route, stick figure, what-if CGI), effects, glitch VFX, colour, music arc, sound and QA; and a style library that learns from every approval and rejection.",
   "author": {
     "name": "Atheeb (Berribot)"
   },
@@ -16,6 +16,9 @@
     "sfx",
     "music",
     "style library",
-    "raea"
+    "raea",
+    "animation",
+    "3d",
+    "three.js"
   ]
 }
