@@ -20,6 +20,7 @@ Start every video with the **producer**. It asks which saved style to use, plans
 | typography-titles | Titles, hook headlines, CTA text, lower thirds, kinetic type |
 | ui-motion-graphics | UI screens and elements: ledgers, cards, comment/CTA UIs, mock apps, end cards; easing and tokens |
 | animator | Animated shots with depth, texture and realism. Six modes from Maverick Maltin's MIT skills: breakdown (3D exploded objects), graph, minimal-graphics, map-route, stick-figure, zachdfilms (Higgsfield what-if CGI) |
+| vox-animation | Vox-style explainers: Mixed Media collage, paper-diorama documentary, Vox still-motion. Engines: Higgsfield MCP pipeline (from Sanji Chien's vox-motion-graphics skill) or the raea Vox kit (paper fields, torn-edge cutouts, marker circles, charts, routes, serif captions, Vox camera) |
 | video-effects | Matte-based compositing: cut-outs, text behind subject, paper cut, orbit, frame break, green screen… |
 | vfx-glitch | Engagement punches: invert/shape glitches, RGB split, flashes, strobes |
 | color-grading | Reference-matched looks baked to LUTs; never fake relighting |
@@ -31,6 +32,9 @@ Start every video with the **producer**. It asks which saved style to use, plans
 `Claude video work/_Global library/styles/` on the Mac: one folder per style (`style.json`, `STYLE.md`, `CHANGELOG.md`), plus `INDEX.md`, the learning log `LOG.md` and the `styles.py` tool. Each video gets a `style.lock.json`, so it stays consistent even as the style keeps learning. Mirror for other Claude surfaces: the project doc `claude/style-library.md`.
 
 Seeded styles: `gridd-mmh-ad-story`, `berribot-mmh-explainer`, `claude-showcase-listicle` (draft). Default glitch everywhere: ShapeGlitch (from the cold brew v2 reel).
+
+## v0.8.0
+- New `vox-animation` department: Vox-style explainers in three looks (Mixed Media collage, paper-diorama documentary, Vox still-motion). Engine A is the Higgsfield MCP pipeline from Sanji Chien's *vox-motion-graphics* skill (style key, block prompts, narrator, assembly; kept in `references/`). Engine B is a raea Vox kit (`assets/VoxKit.tsx`, `scripts/vox_assets.py`: paper fields, torn-edge and subject cutouts, marker circles, arrows, bars, self-drawing lines and routes, spotlight, serif word captions, the Vox camera), tested in the cloud. Hybrid for reels: AI scenes as plates, exact type and data in code.
 
 ## v0.7.0
 - New `animator` department with six modes adapted from [claude-animate-skills](https://github.com/maverickmaltin/claude-animate-skills) (MIT, Maverick Maltin): breakdown, graph, minimal-graphics, map-route, stick-figure, zachdfilms. Each mode keeps its MODE.md, template, examples and `render.py`; output MP4s go into the raea composition.
