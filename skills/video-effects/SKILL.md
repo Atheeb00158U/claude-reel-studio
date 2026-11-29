@@ -7,6 +7,8 @@ description: "Builds compositing video effects in the locked style from subject 
 
 Read the style first: `style.lock.json` → `video_effects` (allowed vocabulary, budget, rules). Glitches and engagement punches belong to `vfx-glitch`; grades to `color-grading`.
 
+From OpenMotion (priority where it overlaps): the motion should happen on the content that carries meaning, not on an outer container; separate "what the picture proves" from "what experience the motion gives"; give key motions a time shape (wind-up, travel, contact, settle, readable hold) and judge it at normal speed; when camera and subject move together, make sure the subject's own change is legible ([motion craft](../director/references/motion-craft.md), [motion phrases](../director/references/motion-phrases.md)). Moving textures and particle breakup (dissolves, scrolling panels, luminous marks) can use OpenMotion's tested reconstruction helpers in raea: [recreate rendering](../recreate/references/rendering.md).
+
 ## The one move behind most effects
 Duplicate the shot, put the subject cut-out on top, put something between (text, glow, cards, a frame, a new background).
 

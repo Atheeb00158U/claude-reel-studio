@@ -7,6 +7,8 @@ description: Writes the hook, script and beats for a video in the locked style, 
 
 Read the style first: `style.lock.json` → `script_voice` and `format.structure` (or `styles.py show <id> --section script_voice`).
 
+From OpenMotion (priority where it overlaps): write first "what change will the viewer experience", then the lines; separate what the words announce from what the picture lets the viewer experience ([director](../director/SKILL.md)). Never invent claims; unproven product behaviour is phrased as a concept. VO timing feeds captions only from real bases — per-line Voice Studio files measured with `silencedetect`, then a word-timestamp transcription of the assembly ([VO and editable captions](../production/references/sound.md#vo-and-editable-captions)); when VO sets the length, scenes follow the voice instead of keeping an old duration with unplanned gaps.
+
 ## Script
 1. Structure from `format.structure`; length inside `format.length_s`.
 2. **Hook in the first 3 s** following `script_voice.hook_rule` (for ad stories: the ad's most famous moment, then the question).

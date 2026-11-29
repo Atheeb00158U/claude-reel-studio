@@ -5,13 +5,14 @@ description: "Studies reference videos frame by frame (30 fps minimum) and turns
 
 # Reference analyst
 
-Turns reference videos into numbers a style can hold. A worked example of a full analysis is `references/example-showcase-analysis.md` (4 showcase reels, Nov 21 2026).
+Turns reference videos into numbers a style can hold. Method from OpenMotion (priority where it overlaps): [reading and measuring a reference video](../production/references/reference-video.md) — read the whole reference before deciding anything; overviews are for navigation only, motion is judged on consecutive native frames; at each change read where an element comes from, how it changes, how it leaves and its edge treatment; a cover, thumbnail or description is never a watched video. A worked example of a full analysis is `references/example-showcase-analysis.md` (4 showcase reels, Nov 21 2026).
 
 ## Steps
 1. **Get the files.** Uploaded files are in the uploads folder. Instagram/YouTube/X references: see the `footage-research` skill. Keep references in `_Global library/references/<style-id>/` and note they are reference only.
 2. **Probe:** resolution, fps, duration (`ffprobe`). Analyse at the native rate, never below 30 fps.
 3. **Frames:** dump every frame small (`fps=30,scale=180:320`). Make a 2 fps overview sheet per video first, then 30 fps sheets (15 columns × 8 rows per sheet) for every section with something happening. Pull full-resolution frames to read text, lists, fonts and UI.
-4. **Cuts and events:** frame-difference spikes (mean absolute luma difference > 4× the median) give cuts, flashes and effect starts. ffmpeg scene detection doesn't work in this build.
+4. **Cuts and events:** `python3 ../production/scripts/measure.py cuts REF` (first draft; verify each cut on adjacent frames) and `measure.py events REF --map --out DIR` (change/hold map + sound onsets). Frame-difference spikes (mean absolute luma difference > 4× the median) remain the manual check. ffmpeg scene detection doesn't work in this build.
+4b. **Precise questions:** `measure.py curve` (start/end/duration/travel/overshoot + closest ease of one move), `measure.py ink` (text ink height/width in a region), `measure.py look` (background colour grid and luminance falloff), `measure.py frames --range a,b --roi` (consecutive frames of one move), `measure.py extract` (logos/screenshots from the sharpest frame); for tracked travel and camera moves `recreate/scripts/vision_tools.py measure|register|observe`.
 5. **Words:** transcribe with faster-whisper-small.en (`_Global library/models/faster-whisper-small.en/`; stage `parts/` and `cat` them; decode audio with ffmpeg to float32). Line each visual event up with the word it lands on: this is how "the effect lands on the first frame of the item name" was found.
 6. **Measure, don't describe.** For each department, record numbers:
    - format and structure (beats with timestamps, % of runtime);

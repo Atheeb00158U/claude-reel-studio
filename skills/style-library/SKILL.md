@@ -7,6 +7,8 @@ description: Keeps the library of saved editing styles (per client and format) s
 
 A style is everything that makes a client's videos look and sound like one series. The library is where styles live, and the learning log is how they get better.
 
+From OpenMotion: a style protects consistency, not sameness of content — keep the brand's type, grammar, material and motion character, but let segments change density, scale, intensity and pauses by content; budgets are ceilings, not quotas; and when a style rule only exists because a template or code was convenient, question it ([review — checks against scripts converging on sameness](../production/references/review.md#checks-against-scripts-converging-on-sameness)). A template (`template-to-video`, `video-to-template`) is structure; a style is look and rules; a video can use both.
+
 ## Where it lives
 - On the Mac: `Claude video work/_Global library/styles/` (device_bash: `$HOME/mnt/Claude video work/_Global library/styles/`).
   - `<style-id>/style.json`: the rules every department reads (schema: `references/style-schema.md`).

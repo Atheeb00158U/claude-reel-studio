@@ -1,16 +1,25 @@
 # claude-reel-studio
 
-Reel Studio, a Claude Cowork / Claude Code plugin (v0.7.0). Install by zipping this folder as `reel-studio.plugin`, or add the repo as a plugin source.
+Reel Studio, a Claude Cowork / Claude Code plugin (v0.9.0). Install by zipping this folder as `reel-studio.plugin`, or add the repo as a plugin source.
 
 # Reel Studio — a video production team
 
-Start every video with the **producer**. It asks which saved style to use, plans the video, hands each job to the right department, gates drafts through QA, and logs what you approve or reject back into the style so the next video comes out consistent.
+Start every video with the **producer**. Since v0.9.0 the team runs OpenMotion's production method on the raea engine (see `OPENMOTION-MERGE.md`). It asks which saved style to use, plans the video, hands each job to the right department, gates drafts through QA, and logs what you approve or reject back into the style so the next video comes out consistent.
 
 ## The team
 
 | Skill | Role |
 | --- | --- |
-| producer | Brief → choose style → plan → hand-offs → drafts → feedback → delivery |
+| producer | Routes the request (original / template / recreate / edit / media / design / game) → intake (style, rights, missing facts) → director → hand-offs → drafts → feedback → delivery |
+| director | Creative plan as an action script, motion craft, motion phrases, sound narrative, creative review (OpenMotion) |
+| production | Scoped edits, previews, raea renders, verification and delivery; the shared rules every department reads; `measure.py`, `verify_export.py`, `prepare_font.py`, `font_specimen.py` (OpenMotion) |
+| recreate | Rebuild a reference video as our own editable raea film, measured not guessed; texture/particle reconstruction helpers proven in raea (OpenMotion) |
+| template-to-video | Make a video from a raea template or an earlier video; browse templates (OpenMotion) |
+| video-to-template | Turn a reference into a reusable, portable raea template in `_Global library/templates` (OpenMotion) |
+| media | AI image/video/speech/music through OpenMotion Cloud, raea gen, Higgsfield or Voice Studio, with spend approval first (OpenMotion) |
+| design | Prototypes, decks, documents, web clones, live artifacts, covers/thumbnails (OpenMotion) |
+| game | Playable ads and games: arcade-2d / coop-3d kits, simulate + headless playtest, covers, raea trailers (OpenMotion) |
+| openmotion-cloud | Optional OpenMotion Cloud connection for its template library, Motion.md and media; never the engine |
 | style-library | Saved styles per client/format (motion, transitions, glitches, captions, UI, colour, SFX, music, mix), version history and the learning log |
 | reference-analyst | Studies reference videos at 30 fps and turns them into a new draft style |
 | script-and-voice | Hook, script, beats, Voice Studio VO, word timings |
@@ -32,6 +41,11 @@ Start every video with the **producer**. It asks which saved style to use, plans
 `Claude video work/_Global library/styles/` on the Mac: one folder per style (`style.json`, `STYLE.md`, `CHANGELOG.md`), plus `INDEX.md`, the learning log `LOG.md` and the `styles.py` tool. Each video gets a `style.lock.json`, so it stays consistent even as the style keeps learning. Mirror for other Claude surfaces: the project doc `claude/style-library.md`.
 
 Seeded styles: `gridd-mmh-ad-story`, `berribot-mmh-explainer`, `claude-showcase-listicle` (draft). Default glitch everywhere: ShapeGlitch (from the cold brew v2 reel).
+
+## v0.9.0
+- **OpenMotion merged in** (github.com/nexu-io/openmotion, Apache-2.0; `NOTICE`, `LICENSES/`): all nine skills copied, translated from Chinese and rewired from OpenMotion's cloud/HyperFrames runtime to **raea** (always the engine). New skills: director, production, recreate, template-to-video, video-to-template, media, design, game, openmotion-cloud. Where OpenMotion and Reel Studio overlapped, OpenMotion's rules now win (routing, intake, action scripts, risk-first drafts, hand-offs, materials, captions timing, typography, sound anchors, creative review, verification, edit flow); Reel Studio's style library, rights modes, Voice Studio, kits and QA tools stay. Full decision table: `OPENMOTION-MERGE.md`.
+- New tested tools replacing OpenMotion server tools: `production/scripts/measure.py` (probe, cuts, events, frames, curve, ink, look, extract), `verify_export.py`, `prepare_font.py` + 40-family curated catalogue, `font_specimen.py`; `recreate/scripts/vision_tools.py` (+ OpenMotion's OpenCV helpers) and `ReconstructionCanvas.tsx` (OpenMotion's texture/particle runtime working in raea via canvas ref callbacks); `game/scripts/simulate.mjs` and `playtest.mjs`.
+- raea findings: canvas 2D works from a ref callback; `new Image` loads only sized data: URLs; create canvas layers lazily (`producer/references/engine-raea.md`).
 
 ## v0.8.0
 - New `vox-animation` department: Vox-style explainers in three looks (Mixed Media collage, paper-diorama documentary, Vox still-motion). Engine A is the Higgsfield MCP pipeline from Sanji Chien's *vox-motion-graphics* skill (style key, block prompts, narrator, assembly; kept in `references/`). Engine B is a raea Vox kit (`assets/VoxKit.tsx`, `scripts/vox_assets.py`: paper fields, torn-edge and subject cutouts, marker circles, arrows, bars, self-drawing lines and routes, spotlight, serif word captions, the Vox camera), tested in the cloud. Hybrid for reels: AI scenes as plates, exact type and data in code.

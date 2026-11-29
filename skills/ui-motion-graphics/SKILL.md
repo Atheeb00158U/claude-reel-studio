@@ -7,6 +7,8 @@ description: "Designs and animates UI motion graphics in the locked style: real 
 
 Read the style first: `style.lock.json` → `ui_motion` (easing, durations in frames, palette, components, rules) and `end_card`. Then read **`references/real-app-motion-grammar.md`**: it is the default grammar Atheeb approved, after two rejected passes. Follow it even when no references are given.
 
+From OpenMotion (priority where it overlaps): the motion should happen on the content that carries meaning, not on an outer container; separate "what the picture proves" from "what experience the motion gives"; give key motions a time shape (wind-up, travel, contact, settle, readable hold) and judge it at normal speed; when camera and subject move together, make sure the subject's own change is legible ([motion craft](../director/references/motion-craft.md), [motion phrases](../director/references/motion-phrases.md)). Screenshots prove a UI exists; to claim "it changes with the operation" show a real, followable change (a rebuilt UI in this kit), or label it a concept — never fake a recording ([decisions](../production/references/decisions.md#a-materials-role-decides-how-it-occupies-time)). A recurring UI object shows its *current* state in every later appearance.
+
 ## The default grammar (approved Nov 2026)
 1. **Show the real thing, rebuilt accurately.** Every graphic is the real app or artefact the line talks about, rebuilt 1:1 in code: layout, fonts, colours, icons and spacing, with example content. Examples:
    - an office or family WhatsApp group;

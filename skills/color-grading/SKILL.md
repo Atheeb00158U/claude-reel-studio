@@ -7,6 +7,8 @@ description: "Colour-grades footage in the locked style: corrects exposure and w
 
 Read the style first: `style.lock.json` → `color` (look, LUT path, reference frames, grain, vignette, rules). If the style has a `lut`, apply it; build a new look only when asked or when the style has none.
 
+From OpenMotion (priority where it overlaps): colour can carry the main visual event — choose the roles of large colour fields and accents and when to invert or return — but saturation, number of colours or background swaps prove nothing by themselves ([motion craft](../director/references/motion-craft.md#organise-contrast-and-unity-across-the-film)). When comparing looks, keep the same frame and judge by what the grade does for the subject.
+
 Our method (Nov 21 2026) borrows ideas from public Claude skills (MIT): isaacrowntree/color-grade-ai (measure then correct, log-vs-display check, shot matching, emit .cube) and agamm/video-agent color-grade (several looks on one sheet, user picks, apply as LUT). Their scripts are not used; ours is bundled as `scripts/refgrade.py` (`${CLAUDE_PLUGIN_ROOT}/skills/color-grading/scripts/refgrade.py`; copy also in `_Global library/tools/grading/`). Needs numpy, opencv-python, Pillow.
 
 ## Steps

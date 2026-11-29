@@ -7,6 +7,8 @@ description: "Makes Vox-style motion-graphics explainers and inserts: editorial 
 
 The Vox department: a story told as a motion-designed magazine spread, never a filmed scene. Built from Sanji Chien's *vox-motion-graphics* skill and his Higgsfield breakdown (Aug 2026; the original pipeline is kept in `references/higgsfield-pipeline.md`), merged with our Vox reference study (project doc `claude/bible-vox-still-motion.md`) and Reel Studio's own pipeline.
 
+From OpenMotion (priority where it overlaps): the motion should happen on the content that carries meaning, not on an outer container; separate "what the picture proves" from "what experience the motion gives"; give key motions a time shape (wind-up, travel, contact, settle, readable hold) and judge it at normal speed; when camera and subject move together, make sure the subject's own change is legible ([motion craft](../director/references/motion-craft.md), [motion phrases](../director/references/motion-phrases.md)). AI scenes follow the [generation timing ladder](../production/references/materials.md#generation-timing-ladder) and [cross-shot consistency](../production/references/materials.md#cross-shot-consistency); generated pixels never carry editable text, data, logos or captions.
+
 ## Three looks (pick one per video; never mix)
 
 | Look | What it is | Best for | Recipe |

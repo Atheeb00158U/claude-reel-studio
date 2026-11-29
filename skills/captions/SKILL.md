@@ -9,6 +9,8 @@ The department for every word that is spoken and also shown. Titles, headlines, 
 
 Read the style first: `style.lock.json` → `captions` (mode, words per chunk, faces, sizes, case, ink, accent, treatment, reveal, position, stack settings, rules). The style's numbers win over the defaults below. Research and measured references behind every default: `references/research.md`.
 
+From OpenMotion (priority where it overlaps): [VO and editable captions](../production/references/sound.md#vo-and-editable-captions) — make a caption track only when it's asked for, the reference has captions, or spoken lines aren't already carried by synced on-screen type (never two sets of text over each other); timing comes only from real bases (returned timestamps, per-line VO files measured with `silencedetect`, or a word-timestamp transcription), never estimated on an unsplit file; captions stay an editable layer driven by `words.json`, never baked into generated pixels; a re-timed or reworded track is updated in place, never duplicated. Faces and type choices follow [typography](../production/references/typography.md).
+
 ## 1. Pick the mode (one per section, never two in the same moment)
 | Mode | What it is | Words per chunk | Lines | Typical style |
 | --- | --- | --- | --- | --- |

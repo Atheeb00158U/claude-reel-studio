@@ -1,0 +1,18 @@
+Reel Studio (Atheeb, Berribot)
+
+Includes material from OpenMotion (https://github.com/nexu-io/openmotion),
+Copyright the OpenMotion authors, licensed under the Apache License 2.0
+(LICENSES/OpenMotion-Apache-2.0.txt). Ported Nov 29 2026 into the skills
+director, production, recreate, template-to-video, video-to-template, design,
+media, game and openmotion-cloud. Changes: translated from Chinese to English,
+renamed, and rewired from OpenMotion's cloud MCP / HyperFrames runtime to the
+raea engine and Reel Studio's tools; new local scripts replace OpenMotion
+server tools. See OPENMOTION-MERGE.md for the full list of changes.
+
+The game skill also includes material from higgsfield-ai/skills (MIT,
+skills/game/LICENSE-HIGGSFIELD) and CC0 KayKit characters
+(skills/game/assets/kits/characters/LICENSE-KayKit.txt); three.js is MIT
+(skills/game/assets/kits/vendor/LICENSE-three.txt).
+
+The animator modes include MIT material from Maverick Maltin's
+claude-animate-skills (skills/animator/modes/LICENSE-maverickmaltin-animate-skills.txt).

@@ -7,6 +7,8 @@ description: Designs titles, headlines, hook text, lower thirds, number callouts
 
 Read the style first: `style.lock.json` → `captions.fonts` (the faces), `typography` if the style has it (title faces, scale, accent colour, animations), and `ui_motion` (easing, durations).
 
+From OpenMotion (priority where it overlaps): [Typography for motion](../production/references/typography.md) — choose faces from the content and the real words, compose with the actual copy at phone size (the full frame shown 360 px wide), use the face that was chosen (no silent fallbacks), and diagnose a font complaint as resource → hierarchy/reading → content fit. Text can be the main motion itself ([motion phrases](../director/references/motion-phrases.md), example 1): stress, spacing and timing perform the meaning; don't give every word the same entrance. Open choices use the curated catalogue: `production/scripts/prepare_font.py list|<id> --dest src/media/fonts` and compare candidates with `production/scripts/font_specimen.py` on the real copy ([fonts](../production/references/fonts.md)).
+
 ## Principles
 - **Two text systems, never mixed in one moment:** running captions (`captions` skill) and designed titles/headlines (this skill). When a headline is on screen, running captions clear or sit clearly apart.
 - **Hierarchy from one move at a time:** scale, weight, colour, placement or motion. Use a fixed scale per style (e.g. headline : small line ≈ 2.5–4 : 1; title : caption ≈ 1.5–2.5 : 1) and don't add new sizes per video.

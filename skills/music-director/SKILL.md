@@ -9,6 +9,8 @@ Owns the **music arc**: which music plays when, and how it changes, so the sound
 
 Read the style first: `style.lock.json` → `sound.music` (`rule`, `rights`, `arc` settings, approved tracks, `avoid`). Rights follow `sound.music.rights` (copyright-free → royalty-free / CC BY / licensed only).
 
+From OpenMotion (priority where it overlaps): music has a narrative job first ([sound narrative](../director/references/sound-narrative.md)); when music sets the timing, get a real usable piece early and make a rough cut with it before polishing; one piece across several shots stays one continuous source range (trim head/tail, fade) with time, beat and tails continuous across picture cuts, and mid-track edits happen on real phrases ([music across shots](../production/references/sound.md#music-across-shots)). Not every motion must hit the beat; reading time beats the grid.
+
 ## Steps
 1. **Arc from the story.** From `beats.json` and the script, give every section a mood and, where it matters, an energy and shape (`build` / `fall`). Use `references/emotion-map.md` (vocabulary, families, rules) and pick a template from `references/arc-and-transitions.md`. Mark voiced vs voiceless sections, the payoff, and any deliberate stop (`silence`). Write `03_project/scripts/arc.json`, with picture cut times and the path to `words.json`.
    - Style rule "one popular track under everything" → `"mode": "one_track"`: the arc becomes a shape on one song (best start offset, its drop on the payoff, strip-backs under talky parts).

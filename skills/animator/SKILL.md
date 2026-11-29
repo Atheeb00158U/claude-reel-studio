@@ -7,6 +7,8 @@ description: "Makes the animated shots of a reel in the locked style, with depth
 
 The animation department. It makes the shots that are drawn instead of filmed: whole full-screen inserts, the top half of a split, or a plate composited behind the speaker. Read `style.lock.json` first (`animation`, `ui_motion`, palette, fonts, grain). Then read **`references/depth-texture-realism.md`**: Atheeb's bar after "the animations are looking cheap and basic" (Nov 2026).
 
+From OpenMotion (priority where it overlaps): the motion should happen on the content that carries meaning, not on an outer container; separate "what the picture proves" from "what experience the motion gives"; give key motions a time shape (wind-up, travel, contact, settle, readable hold) and judge it at normal speed; when camera and subject move together, make sure the subject's own change is legible ([motion craft](../director/references/motion-craft.md), [motion phrases](../director/references/motion-phrases.md)). Generated plates (zachdfilms mode) follow the [generation timing ladder](../production/references/materials.md#generation-timing-ladder) and [cross-shot consistency](../production/references/materials.md#cross-shot-consistency); spend approval through `media`.
+
 ## The six modes
 
 Each mode is a complete recipe from Maverick Maltin's *6 Claude Skills to Animate Anything* (MIT; `modes/LICENSE-maverickmaltin-animate-skills.txt`). Read the mode's `modes/<mode>/MODE.md` and follow it. Wherever a MODE.md says `${CLAUDE_SKILL_DIR}`, use `${CLAUDE_SKILL_DIR}/modes/<mode>`.
